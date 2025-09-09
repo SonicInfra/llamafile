@@ -9,7 +9,7 @@ on:
 jobs:
   ubuntu-sonicinfra-make:
     timeout-minutes: 60
-    runs-on: [sonicinfra, 4c]
+    runs-on: sonicinfra-ae4-4c
 
     steps:
       - name: Clone
